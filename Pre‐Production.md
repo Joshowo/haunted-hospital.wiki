@@ -35,7 +35,7 @@ As for the bubble diagrams, they were quite fun to draw out and gave me a genera
 
 
 ![Screenshot (37)](https://github.com/Joshowo/spooky-asylum/assets/146879990/bc64c708-ec25-4d3e-a654-1c57386d4a14)
-### An example of my early design process. I wanted to replicate the feel hospital as close as I can 
+### An example of my early design process. I wanted to replicate the feel of a hospital as close as I can 
 
 Like all early ideas, they start off ambitious, and I was set on creating special that I could be proud to look at. 
 
