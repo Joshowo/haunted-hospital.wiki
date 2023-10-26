@@ -12,7 +12,10 @@ What I intend to hopefully bring out in my final product is something that will 
 ![Screenshot (36)](https://github.com/Joshowo/spooky-asylum/assets/146879990/a27f9a61-bfff-487a-84cd-7106b1c2990e)
 
 
-This is another example of something that I've hoped can emphasis the feeling of a place being overrun by supernatural forces 
+This is another example of something that I've hoped can emphasis the feeling of a place being overrun by supernatural forces. In this screen, the grenade launcher is meant to be a focal point of the map with a high risk-reward scenario that is surely to gift the player brave enough to jump over the lava pit a powerful advantage on the battlefield. 
+
+
+
 
 
  
