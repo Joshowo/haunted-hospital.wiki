@@ -24,4 +24,30 @@ Within the playtesting, I noticed players would stay within one area of the map,
 Overall, I feel satisfied with the quality of the map and I'm excited to see what players say. 
 
 
+# Haunted Hospital V03 
+
+The map was a succuss! For the most part, as there were still flaws within the flow of the map as well as a lack of verticality. Considering the state of the map didn't account for verticality, I had to make some major changes to the overall design of the map while still keeping close to what I originally envisioned. 
+
+## Before and After images of the lobby 
+
+### Before
+![Screenshot (41)](https://github.com/Joshowo/haunted-hospital/assets/146879990/ab7bfdbf-dd3d-42fa-a763-a3920104c394)
+
+## After
+![Screenshot (42)](https://github.com/Joshowo/haunted-hospital/assets/146879990/8d5b7c26-7b6c-469a-9781-66def6ee10da)
+
+The lobby is no longer one contained by rather connected to multiple areas of the map, improving the flow of the map 
+As for the verticality, I had completely rehaul the area to allow the use of verticality among players. 
+
+## Grenade Launcher room V03 
+
+![Screenshot (43)](https://github.com/Joshowo/haunted-hospital/assets/146879990/a076fe3a-b90f-49c2-b172-1d1fae1bd6fb)
+
+### Elevators in the back of the room plus a teleporter provide multiple venues of entry
+
+![Screenshot (44)](https://github.com/Joshowo/haunted-hospital/assets/146879990/b0b9e135-8a9d-4bd0-aa34-43e832fa3675)
+
+
+With the increased pathways and overall general layout changed from the previous iterations, I hope players are able to enjoy the map and the changes that come with it 
+
 
