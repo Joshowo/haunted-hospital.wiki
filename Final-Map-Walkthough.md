@@ -20,5 +20,7 @@ I will also be adding screenshots of the map down below
 
 ![Screenshot (50)](https://github.com/Joshowo/haunted-hospital/assets/146879990/de246f19-5e7f-453b-8f6a-586602aff82f)
 
+ I will also be including my own walkthrough of the Haunted Hospital map so that you are able to see the ideas that I had for lighting, as well as some insight into the different design choices that I had for the map. 
 
-## 
+## https://youtu.be/-xRzj5A5gbo?si=2MPhT_knY6UBCA2L
+
